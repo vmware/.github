@@ -1256,25 +1256,24 @@ if __name__ == "__main__":
 
 
 # ---------------------------------------------------------------------------
-# The gate workflow may only reference paths it actually checks out.
+# The sweeper workflow may only reference paths it actually checks out.
 # ---------------------------------------------------------------------------
 class TestGateWorkflowPaths(unittest.TestCase):
-    """`required-compliance.yml` sparse-checks-out part of this repo, then
-    hands filesystem paths to the job through `env:`. A path pointing outside
-    that subset names a file that does not exist on the runner.
+    """`cla_sweeper.yml` sparse-checks-out part of this repo, then hands
+    filesystem paths to the job through `env:`. A path pointing outside that
+    subset names a file that does not exist on the runner.
 
-    This shipped: `LICENSES_JSON` pointed at
+    This shipped once, in the per-repo gate workflow (required-compliance.yml,
+    retired with option B): `LICENSES_JSON` pointed at
     `.github-tools/data/licenses_all.json` while the checkout pulled only
     `scripts`. It was inert purely by luck — `license_detector` consults that
     variable only when handed no `catalog_data`, and production always passes
-    both catalogues in memory from the API fetch. Ruleset 12239008 pins this
-    workflow to `refs/heads/main`, so a future caller that omitted
-    `catalog_data` would have found the missing file in production, with no
-    pre-merge signal anywhere.
+    both catalogues in memory from the API fetch. The sweeper now posts the
+    required Check CLA/DCO status on its own, so it gets the same guard.
     """
 
     WORKFLOW = (Path(__file__).resolve().parents[1]
-                / ".github" / "workflows" / "required-compliance.yml")
+                / ".github" / "workflows" / "cla_sweeper.yml")
 
     @classmethod
     def setUpClass(cls):
@@ -1416,8 +1415,8 @@ class TestTestsWorkflowPathsFilter(unittest.TestCase):
     That has now happened three times: `cla/**` was missing when the tests
     that parse the allowlist were added (#74), `data/**` was missing while
     TestOverrideMatchesTheRealCatalogue parsed the real catalogue (#76), and
-    `required-compliance.yml` was missing when TestGateWorkflowPaths was added
-    to guard it. Each time the guard existed and simply never ran.
+    the gate workflow was missing when TestGateWorkflowPaths was added to
+    guard it. Each time the guard existed and simply never ran.
 
     Derives its expectations from the same constants the tests use, rather
     than a hand-kept list that would drift out of date in the same way.

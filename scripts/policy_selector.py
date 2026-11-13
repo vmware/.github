@@ -27,9 +27,11 @@ except ImportError:
 # --- [INTEGRATION END] -------------------------------------
 
 # --- CONFIGURATION ---
-# The context the org ruleset requires. MUST NOT match the job name in
-# .github/workflows/required-compliance.yml — see the comment there for why
-# letting them collide makes the gate fail open.
+# The context the org ruleset requires, posted by the sweeper as the
+# legal-compliance-bot App. The ruleset accepts this context only from that
+# App (integration_id 2738185), so a workflow job or another token posting a
+# status with the same name cannot satisfy it. Keep the name stable: the
+# ruleset matches it exactly.
 STATUS_CONTEXT = "Check CLA/DCO"
 BOT_ALLOWLIST = ["dependabot[bot]", "github-actions[bot]", "renovate[bot]"]
 
@@ -632,7 +634,7 @@ def process_single_pr(pr_number, pr_head_sha, pr_user, repo_full_name, gh_token,
     # --- 1. FETCH CONFIGURATION ---
     # Reuse the caller's pre-fetched config if provided (e.g. a sweep run
     # fetching once for many PRs); otherwise fetch fresh — correct either
-    # way, since required-compliance.yml only ever processes one PR per run.
+    # way, since the event-mode entry point (main) only ever processes one PR.
     config = shared_config or fetch_shared_config(api_root, gh_token)
     allowlist_data = config["allowlist_data"]
     allowlist_repos = config["allowlist_repos"]
