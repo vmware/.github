@@ -153,6 +153,17 @@
       "head_sha": "8a84005c3358074c55eeeff84d1473dbf6ab86b2",
       "comment_id": 6632272026,
       "agreement_version": "1.0"
+    },
+    {
+      "name": "aniket-deole",
+      "id": 2942620,
+      "signedAt": "2026-12-01T18:14:30.573430Z",
+      "org": "vmware",
+      "repo": "vmware/govmomi",
+      "pr_number": 4216,
+      "head_sha": "ad5261473778d07e5daf40169afca55702400295",
+      "comment_id": 7169064011,
+      "agreement_version": "1.0"
     }
   ]
 }
