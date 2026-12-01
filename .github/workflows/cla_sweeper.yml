@@ -52,7 +52,6 @@ jobs:
           # Scripts from the same commit as this workflow file. Scheduled runs
           # are on main, so they behave exactly as before; a manual run on a
           # branch tests that branch's scripts, which `ref: main` never did.
-          # (required-compliance.yml stays on main: it runs in other repos.)
           ref: ${{ github.sha }}
           sparse-checkout: |
             scripts
