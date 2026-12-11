@@ -263,6 +263,17 @@
       "head_sha": "31ca5dee2710c7962ecec9a11679e75150edd86a",
       "comment_id": 7543854562,
       "agreement_version": "1.0"
+    },
+    {
+      "name": "Nyaenya-Devine",
+      "id": 314471081,
+      "signedAt": "2026-12-11T11:59:14.173453Z",
+      "org": "vmware",
+      "repo": "vmware/open-vm-tools",
+      "pr_number": 818,
+      "head_sha": "2e0595b43a6b8fcca3790973b1ec310aa6f9caff",
+      "comment_id": 7619688158,
+      "agreement_version": "1.0"
     }
   ]
 }
