@@ -274,6 +274,17 @@
       "head_sha": "2e0595b43a6b8fcca3790973b1ec310aa6f9caff",
       "comment_id": 7619688158,
       "agreement_version": "1.0"
+    },
+    {
+      "name": "wenyinos",
+      "id": 13145176,
+      "signedAt": "2026-12-12T18:21:13.472783Z",
+      "org": "vmware",
+      "repo": "vmware/open-vm-tools",
+      "pr_number": 819,
+      "head_sha": "7bf8a5b72969c5e42506f1f28339a34a38ebe2ef",
+      "comment_id": 7657098447,
+      "agreement_version": "1.0"
     }
   ]
 }
