@@ -296,6 +296,17 @@
       "head_sha": "a49ea91b48e112013158acff6a8ab0b910c06553",
       "comment_id": 7694620360,
       "agreement_version": "1.0"
+    },
+    {
+      "name": "DanilenkoDA",
+      "id": 113019863,
+      "signedAt": "2026-12-16T11:32:02.081679Z",
+      "org": "vmware",
+      "repo": "vmware/terraform-provider-vcd",
+      "pr_number": 1441,
+      "head_sha": "93e39033b3391ffab5fed1ca98ee68a91b3b357e",
+      "comment_id": 7768964147,
+      "agreement_version": "1.0"
     }
   ]
 }
