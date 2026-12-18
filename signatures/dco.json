@@ -164,6 +164,17 @@
       "head_sha": "ad5261473778d07e5daf40169afca55702400295",
       "comment_id": 7169064011,
       "agreement_version": "1.0"
+    },
+    {
+      "name": "tkoscieln",
+      "id": 147053087,
+      "signedAt": "2026-12-18T14:35:36.499978Z",
+      "org": "vmware",
+      "repo": "vmware/govmomi",
+      "pr_number": 4233,
+      "head_sha": "c60cb718d8936fc95800a73d085318e85098a022",
+      "comment_id": 7843269747,
+      "agreement_version": "1.0"
     }
   ]
 }
