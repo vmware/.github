@@ -318,6 +318,17 @@
       "head_sha": "f3de846775d2f9689f67c9de9ec1d64853f094b3",
       "comment_id": 7851725314,
       "agreement_version": "1.0"
+    },
+    {
+      "name": "hhuchang",
+      "id": 4915396,
+      "signedAt": "2026-12-20T08:57:09.167391Z",
+      "org": "vmware",
+      "repo": "vmware/open-vm-tools",
+      "pr_number": 821,
+      "head_sha": "a855faa7340992d8a1d569c59f78f19e83be2e31",
+      "comment_id": 7883776992,
+      "agreement_version": "1.0"
     }
   ]
 }
