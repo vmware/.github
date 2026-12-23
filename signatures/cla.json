@@ -340,6 +340,17 @@
       "head_sha": "8dc10c7dd26bfae057945d5c6d423241512631bc",
       "comment_id": 7946976001,
       "agreement_version": "1.0"
+    },
+    {
+      "name": "giuliobenetti",
+      "id": 2040297,
+      "signedAt": "2026-12-23T21:56:02.689107Z",
+      "org": "vmware",
+      "repo": "vmware/open-vm-tools",
+      "pr_number": 822,
+      "head_sha": "ad7c40ce926c56047c72a66bc3dc9181fe322391",
+      "comment_id": 8010232120,
+      "agreement_version": "1.0"
     }
   ]
 }
