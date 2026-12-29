@@ -351,6 +351,17 @@
       "head_sha": "ad7c40ce926c56047c72a66bc3dc9181fe322391",
       "comment_id": 8010232120,
       "agreement_version": "1.0"
+    },
+    {
+      "name": "pascalinthecloud",
+      "id": 19240096,
+      "signedAt": "2026-12-29T23:12:42.534847Z",
+      "org": "vmware",
+      "repo": "vmware/terraform-provider-vsphere",
+      "pr_number": 2821,
+      "head_sha": "48f3346c29997ddcb8781e8ecc6b3fa3b99a2b6a",
+      "comment_id": 8202901407,
+      "agreement_version": "1.0"
     }
   ]
 }
