@@ -175,6 +175,17 @@
       "head_sha": "c60cb718d8936fc95800a73d085318e85098a022",
       "comment_id": 7843269747,
       "agreement_version": "1.0"
+    },
+    {
+      "name": "suirindo",
+      "id": 45725946,
+      "signedAt": "2026-12-31T05:13:10.355170Z",
+      "org": "vmware",
+      "repo": "vmware/ansible-collection-alb",
+      "pr_number": 288,
+      "head_sha": "89cf7c302e32d87f2fdef90255930bd46f519f04",
+      "comment_id": 8244933790,
+      "agreement_version": "1.0"
     }
   ]
 }
