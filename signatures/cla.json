@@ -362,6 +362,17 @@
       "head_sha": "48f3346c29997ddcb8781e8ecc6b3fa3b99a2b6a",
       "comment_id": 8202901407,
       "agreement_version": "1.0"
+    },
+    {
+      "name": "suirindo",
+      "id": 45725946,
+      "signedAt": "2026-12-31T05:34:06.499195Z",
+      "org": "vmware",
+      "repo": "vmware/terraform-provider-avi",
+      "pr_number": 729,
+      "head_sha": "f4ca4879c3665a5570b4fbc9471af5f53460fdff",
+      "comment_id": 8245222966,
+      "agreement_version": "1.0"
     }
   ]
 }
